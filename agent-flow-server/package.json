@@ -1,0 +1,28 @@
+{
+  "name": "agent-flow-server",
+  "version": "1.0.0",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "fastify": "^4.28.0",
+    "mathjs": "^13.0.3",
+    "pino": "^9.9.0",
+    "pino-pretty": "^13.1.1",
+    "redis": "^4.6.7",
+    "xss": "^1.0.14"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.12.12",
+    "@types/pino": "^7.0.4",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.2",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.6.3"
+  }
+}
